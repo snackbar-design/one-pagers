@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="112.5" height="72" viewBox="0 0 112.5 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Device">
+<path id="Screen" d="M94.875 6H17.625C17.0037 6 16.5 6.50368 16.5 7.125V52.875C16.5 53.4963 17.0037 54 17.625 54H94.875C95.4963 54 96 53.4963 96 52.875V7.125C96 6.50368 95.4963 6 94.875 6Z" fill="url(#paint0_linear_0_123)"/>
+<path id="Vector" d="M13.5 0.75H99C100.243 0.75 101.25 1.75736 101.25 3V57C101.25 58.2426 100.243 59.25 99 59.25H13.5C12.2574 59.25 11.25 58.2426 11.25 57V3C11.25 1.75736 12.2574 0.75 13.5 0.75Z" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" stroke="#E2D3D6" stroke-opacity="0.75"/>
+<path id="Vector_2" d="M17.625 6H94.875C95.4963 6 96 6.50368 96 7.125V52.875C96 53.4963 95.4963 54 94.875 54H17.625C17.0037 54 16.5 53.4963 16.5 52.875V7.125C16.5 6.50368 17.0037 6 17.625 6Z" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" stroke="#E2D3D6" stroke-opacity="0.75"/>
+<path id="Vector_3" d="M2.25 63.75H110.25L106.5 71.25H6L2.25 63.75Z" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" stroke="#E2D3D6" stroke-opacity="0.75"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_123" x1="16.5" y1="6" x2="58.9774" y2="76.3532" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B594D6" stop-opacity="0.34"/>
+<stop offset="1" stop-color="#35DCC8" stop-opacity="0.26"/>
+</linearGradient>
+</defs>
+</svg>
