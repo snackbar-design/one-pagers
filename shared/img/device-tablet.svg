@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="90" height="67.5" viewBox="0 0 90 67.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Device" clip-path="url(#clip0_0_137)">
+<path id="Screen" d="M82.5 3.75H7.5C5.42893 3.75 3.75 5.42893 3.75 7.5V60C3.75 62.0711 5.42893 63.75 7.5 63.75H82.5C84.5711 63.75 86.25 62.0711 86.25 60V7.5C86.25 5.42893 84.5711 3.75 82.5 3.75Z" fill="url(#paint0_linear_0_137)"/>
+<path id="Vector" d="M7.5 0.75H82.5C86.2279 0.75 89.25 3.77208 89.25 7.5V60C89.25 63.7279 86.2279 66.75 82.5 66.75H7.5C3.77208 66.75 0.75 63.7279 0.75 60V7.5C0.75 3.77208 3.77208 0.75 7.5 0.75Z" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" stroke="#E2D3D6" stroke-opacity="0.75"/>
+<path id="Vector_2" d="M43.5 4.5H46.5" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" stroke="#E2D3D6" stroke-opacity="0.75"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_137" x1="3.75" y1="3.75" x2="60.8311" y2="82.2365" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B594D6" stop-opacity="0.34"/>
+<stop offset="1" stop-color="#35DCC8" stop-opacity="0.26"/>
+</linearGradient>
+<clipPath id="clip0_0_137">
+<rect width="90" height="67.5" fill="white"/>
+</clipPath>
+</defs>
+</svg>
